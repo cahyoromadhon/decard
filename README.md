@@ -1,14 +1,14 @@
 # Decard - Decentralized Card
 
-<img src="https://files.catbox.moe/jyi1g2.png" alt="Project Interface View" width="100%">
+<img src="https://files.catbox.moe/jyi1g2.png" alt="Tampilan Antarmuka Proyek" width="100%">
 
 ## 🛠️ Tech Stack
 
-- **Frontend Framework**: [Next.js 16](https://nextjs.org/) - Modern React framework
+- **Frontend Framework**: [Next.js 16](https://nextjs.org/) - React framework modern
 - **Language**: [TypeScript](https://www.typescriptlang.org/) - Type-safe development
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
 - **Web3 Integration**: 
-  - [Wagmi](https://wagmi.sh/) - React hooks for Web3
+  - [Wagmi](https://wagmi.sh/) - React hooks untuk Web3
   - [Viem](https://viem.sh/) - Ethereum client library
   - [RainbowKit](https://www.rainbowkit.com/) - Wallet connection UI
 - **State Management**: [TanStack React Query](https://tanstack.com/query/latest) - Data fetching & caching
@@ -18,11 +18,11 @@
 
 ### Prerequisites
 - Node.js 18+ 
-- npm or yarn
+- npm atau yarn
 
-### Installation
+### Instalasi
 
-1. Clone the repository
+1. Clone repository
 ```bash
 git clone https://github.com/yourusername/decard.git
 cd decard
@@ -33,14 +33,14 @@ cd decard
 npm install
 ```
 
-3. Run the development server
+3. Jalankan development server
 ```bash
 npm run dev
 ```
 
-4. Open your browser and navigate to `http://localhost:3000`
+4. Buka browser dan akses `http://localhost:3000`
 
-### Important Commands
+### Perintah Penting
 
 ```bash
 # Development server
@@ -49,24 +49,24 @@ npm run dev
 # Production build
 npm run build
 
-# Run production server
+# Jalankan production server
 npm start
 
 # Lint code
 npm run lint
 ```
 
-## 📁 Project Structure
+## 📁 Struktur Proyek
 
 ```
 decard/
 ├── app/
-│   ├── config.ts              # Application configuration
-│   ├── layout.tsx             # Main layout
-│   ├── page.tsx               # Home page
-│   ├── Web3Provider.tsx        # Web3 provider
-│   └── globals.css            # Global styling
-├── public/                    # Static assets
+│   ├── config.ts              # Konfigurasi aplikasi
+│   ├── layout.tsx             # Layout utama
+│   ├── page.tsx               # Halaman beranda
+│   ├── Web3Provider.tsx        # Provider untuk Web3
+│   └── globals.css            # Styling global
+├── public/                    # Asset statis
 ├── package.json               # Dependencies
 ├── tsconfig.json              # TypeScript configuration
 ├── next.config.ts             # Next.js configuration
@@ -74,9 +74,9 @@ decard/
 └── eslint.config.mjs          # ESLint configuration
 ```
 
-## 🤝 How to Contribute
+## 🤝 Cara Kontribusi
 
-We welcome contributions from the community! Here's how to get started:
+Kami sangat menerima kontribusi dari komunitas! Berikut adalah cara untuk berkontribusi:
 
 ### 1. Fork & Clone Repository
 ```bash
@@ -84,92 +84,92 @@ git clone https://github.com/yourusername/decard.git
 cd decard
 ```
 
-### 2. Create a Feature Branch
+### 2. Buat Branch Fitur
 ```bash
-git checkout -b feature/your-feature-name
+git checkout -b feature/nama-fitur
 ```
 
-Use naming convention:
-- `feature/description` - for new features
-- `fix/description` - for bug fixes
-- `docs/description` - for documentation
-- `refactor/description` - for code refactoring
+Gunakan naming convention:
+- `feature/deskripsi` - untuk fitur baru
+- `fix/deskripsi` - untuk bug fix
+- `docs/deskripsi` - untuk dokumentasi
+- `refactor/deskripsi` - untuk refactoring code
 
-### 3. Make Your Changes
-- Ensure code follows the project style guide
-- Run the linter: `npm run lint`
-- Test your changes thoroughly
+### 3. Lakukan Perubahan
+- Pastikan code mengikuti style guide project
+- Jalankan linter: `npm run lint`
+- Test perubahan secara menyeluruh
 
-### 4. Commit with Clear Messages
+### 4. Commit dengan Pesan yang Jelas
 ```bash
-git commit -m "feat: add feature X"
-git commit -m "fix: resolve bug in component Y"
+git commit -m "feat: menambahkan fitur X"
+git commit -m "fix: memperbaiki bug di komponen Y"
 ```
 
-Use conventional commits format for consistency.
+Gunakan conventional commits format untuk konsistensi.
 
-### 5. Push & Create Pull Request
+### 5. Push & Buat Pull Request
 ```bash
-git push origin feature/your-feature-name
+git push origin feature/nama-fitur
 ```
 
-Create a Pull Request with a detailed description:
-- Explain what was changed
-- Mention the reason for changes
-- Include screenshots if there are UI changes
+Buat Pull Request dengan deskripsi yang detail:
+- Jelaskan apa yang diubah
+- Sebutkan alasan perubahan
+- Sertakan screenshot jika ada perubahan UI
 
-### 📋 Pre-Submission Checklist
-- [ ] Code is linted (`npm run lint`)
-- [ ] No console errors
-- [ ] Tested in development environment
-- [ ] Commit messages use conventional commits
-- [ ] PR description is clear and detailed
-- [ ] No breaking changes (or explained in PR)
+### 📋 Checklist Sebelum Submit PR
+- [ ] Code sudah di-lint (`npm run lint`)
+- [ ] Tidak ada console errors
+- [ ] Tested di development environment
+- [ ] Commit messages menggunakan conventional commits
+- [ ] Deskripsi PR jelas dan detail
+- [ ] Tidak ada breaking changes (atau dijelaskan di PR)
 
-### 🎯 Areas That Need Contribution
+### 🎯 Area yang Butuh Kontribusi
 
-- **Smart Contract Development** - Develop smart contracts for blockchain integration
-- **UI/UX Improvements** - Improve design and user experience
-- **Feature Implementation** - Implement new features
-- **Testing** - Unit tests and integration tests
-- **Documentation** - Code documentation and user guides
-- **Bug Fixes** - Report and fix bugs
+- **Smart Contract Development** - Pengembangan smart contract untuk blockchain integration
+- **UI/UX Improvements** - Perbaikan desain dan user experience
+- **Feature Implementation** - Implementasi fitur-fitur baru
+- **Testing** - Unit tests dan integration tests
+- **Documentation** - Dokumentasi code dan user guide
+- **Bug Fixes** - Melaporkan dan memperbaiki bugs
 
-## 📚 Development Guidelines
+## 📚 Guidelines Pengembangan
 
 ### Code Style
-- Use **TypeScript** for type safety
+- Gunakan **TypeScript** untuk type safety
 - Follow ESLint rules
-- Use functional components with hooks
+- Gunakan functional components dengan hooks
 - Implement proper error handling
 
 ### Naming Conventions
 - Components: `PascalCase` (e.g., `CardComponent.tsx`)
 - Functions: `camelCase` (e.g., `handleClick`)
 - Constants: `UPPER_SNAKE_CASE` (e.g., `API_URL`)
-- Files: `kebab-case` for utilities, `PascalCase` for components
+- Files: `kebab-case` untuk utilities, `PascalCase` untuk components
 
 ### Git Workflow
-1. Create a branch from `main` or `develop`
-2. Make atomic and meaningful commits
-3. Push to your fork
-4. Create a Pull Request with clear description
+1. Buat branch dari `main` atau `develop`
+2. Buat commits yang atomic dan meaningful
+3. Push ke fork Anda
+4. Buat Pull Request dengan deskripsi yang jelas
 
-## 📞 Contact & Support
+## 📞 Kontak & Support
 
-- **GitHub Issues**: Report bugs or request features
-- **Discussions**: Discuss project development
+- **GitHub Issues**: Laporkan bugs atau request fitur
+- **Discussions**: Diskusi tentang pengembangan project
 
-## 📄 License
+## 📄 Lisensi
 
-This project is licensed under the [MIT License](LICENSE) - see the LICENSE file for more details.
+Project ini dilisensikan di bawah [MIT License](LICENSE) - lihat file LICENSE untuk detail lebih lanjut.
 
-## 🙏 Thank You
+## 🙏 Terima Kasih
 
-Thank you to all contributors who have helped develop Decard! Your contributions are invaluable to the success of this project.
+Terima kasih kepada semua kontributor yang telah membantu mengembangkan Decard! Kontribusi Anda sangat berarti bagi kesuksesan project ini.
 
 ---
 
-**Project Status**: 🚧 Under Active Development
+**Status Project**: 🚧 Under Active Development
 
-If you have any questions or suggestions, please open an issue or contact the development team.
+Jika Anda memiliki pertanyaan atau saran, silahkan buka issue atau hubungi tim development kami.
